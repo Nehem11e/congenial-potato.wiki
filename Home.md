@@ -23,7 +23,7 @@ the RF board will be very similar to that of the uSDX
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/862e193e-2f44-4cad-9847-0a13f6fd8985)
 
 
-# Reference Repositories
+# References Repositories
 ## High Performance SDR
 https://openhpsdr.org/
 
