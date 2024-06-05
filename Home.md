@@ -32,6 +32,8 @@ https://www.openwebrx.de/
 Receive and Transmit
 https://james.ahlstrom.name/quisk/docs.html
 
+https://github.com/F4HTB/Universal_HamRadio_Remote_HTML5
+
 ## Web based waterfall
 https://github.com/ddcc/d3-waterfall
 
