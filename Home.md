@@ -2,13 +2,15 @@
 
 # Components
 ## Front end
-The Radio that uses a web interface as the front end This would allow for easy cross platform operation
+The front end is any device with speakers, microphone, and a web browser. This approach makes the use of this radio device agnostic
 
 ## Micro Controller
-Also used is a ESP32-S3 this interfaces with the front end computer/mobile device over wifi. It also interfaces with a si5351 CMOS clock generator as well as the RF board for relay switching.
+An ESP32-S3 connected to the front end device through wifi. 
+It also interfaces with a si5351 CMOS clock generator
+It also interfaces with the RF board for relay switching and PA level specification.
 
 ## RF Generator
-The si5351 is used to generate the RF signal 
+A si5351 is used to generate the RF signal 
 
 ## RF Board
-
+the RF board will be very similar to that of the uSDX
