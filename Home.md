@@ -11,7 +11,9 @@ The front end is any device with speakers, microphone, a web browser, and WiFi. 
 ## Micro Controller
 An ESP32-S3 connected to the front end device through wifi. 
 It also interfaces with a si5351 CMOS clock generator
-It also interfaces with the RF board for relay switching and PA level specification. The following image is the diagram for what the ATMEGA238 does ref (https://github.com/threeme3/usdx/blob/master/block.png)
+It also interfaces with the RF board for relay switching and PA level specification. 
+### Legacy Micro Controller
+The following image is the diagram for what the ATMEGA238 does ref (https://github.com/threeme3/usdx/blob/master/block.png)
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/90bb8269-4796-44ba-88f5-d59d228a1015)
 
 
