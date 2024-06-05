@@ -24,6 +24,8 @@ the RF board will be very similar to that of the uSDX
 
 
 # Reference Repositories
+## High Performance SDR
+https://openhpsdr.org/
 
 ## Web based SDR
 Receive only
