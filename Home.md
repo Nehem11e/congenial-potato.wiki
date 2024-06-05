@@ -20,6 +20,10 @@ the RF board will be very similar to that of the uSDX
 
 
 # Reference Repositories
+
+## Web based SDR
+https://www.openwebrx.de/
+
 ## FFT
 https://toughengineer.github.io/demo/dsp/fft-perf/
 
