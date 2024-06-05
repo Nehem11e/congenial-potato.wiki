@@ -32,7 +32,7 @@ https://toughengineer.github.io/demo/dsp/fft-perf/
 https://github.com/pschatzmann/arduino-audio-tools
 
 ### Audio Streaming on Web App
-https://webrtc.github.io/samples/src/content/insertable-streams/audio-processing/
+https://webrtc.github.io/samples/
 
 https://webrtc.github.io/samples/src/content/insertable-streams/audio-processing/
 
