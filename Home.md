@@ -26,7 +26,11 @@ the RF board will be very similar to that of the uSDX
 # Reference Repositories
 
 ## Web based SDR
+Receive only
 https://www.openwebrx.de/
+
+Receive and Transmit
+https://james.ahlstrom.name/quisk/docs.html
 
 ## Web based waterfall
 https://github.com/ddcc/d3-waterfall
