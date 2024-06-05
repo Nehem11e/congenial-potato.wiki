@@ -28,6 +28,9 @@ the RF board will be very similar to that of the uSDX
 ## Web based SDR
 https://www.openwebrx.de/
 
+## Web based waterfall
+https://github.com/ddcc/d3-waterfall
+
 ## FFT
 https://toughengineer.github.io/demo/dsp/fft-perf/
 
