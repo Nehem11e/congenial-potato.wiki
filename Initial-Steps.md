@@ -10,5 +10,8 @@ The ESP32 should listen for Discovery Packets that will get sent by the host dev
 ## Respond with Discovery Reply Packet
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/1e95938f-bf17-4000-a7a2-9837fb54b80a)
 
+## Data Communication
+After the host knows that the ESP32 is there then data can be sent back and forth. Either via **DDC Audio Packets** or **DUC I&Q Data Packets**
+
 
 
