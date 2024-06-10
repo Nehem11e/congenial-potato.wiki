@@ -26,5 +26,6 @@ the RF board will be very similar to that of the uSDX
 # Block Diagram
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/862e193e-2f44-4cad-9847-0a13f6fd8985)
 
+Ref https://www.4sqrp.com/kits/T41/T41-chart1.jpg
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/208bd71c-382c-4c24-a836-c8989a45ce7c)
 
