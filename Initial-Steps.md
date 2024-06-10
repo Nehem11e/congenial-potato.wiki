@@ -13,5 +13,11 @@ The ESP32 should listen for Discovery Packets that will get sent by the host dev
 ## Data Communication
 After the host knows that the ESP32 is there then data can be sent back and forth. Either via **DDC Audio Packets** or **DUC I&Q Data Packets**
 
+### ESP32 should listen for DUC I&Q DATA PACKETs
+![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/eae925cd-9d91-4531-a485-c768b23e41f0)
+
+### ESP32 Resend I&Q Data
+After receiving I&Q Data the ESP32 should loop it back and send it back to the host in a DDC PACKET
+![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/5406278f-695f-4750-b17d-d9bd62b69080)
 
 
