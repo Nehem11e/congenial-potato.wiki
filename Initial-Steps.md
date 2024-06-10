@@ -1,6 +1,13 @@
 The initial steps are to get the ESP32 to speak the openHPSDR protocol. To include some of the functionality of the Hermes Lite 2.
 
+# ESP32 Packet Flow
+
+## Listen For Discovery
 The ESP32 should listen for Discovery Packets that will get sent by the host device(the following screen shots are from [openHPSDR_Ethernet_Protocol_v4.3.pdf](https://github.com/Nehem11e/congenial-potato/blob/main/openHPSDR_Ethernet_Protocol_v4.3.pdf)):
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/b7a8e7d8-709e-4d45-a221-ad8810791282)
+
+## Respond to Discovery
+![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/1e95938f-bf17-4000-a7a2-9837fb54b80a)
+
 
 
