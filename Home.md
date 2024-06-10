@@ -17,11 +17,15 @@ The following image is the diagram for what the ATMEGA238 does ref (https://gith
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/90bb8269-4796-44ba-88f5-d59d228a1015)
 
 
-## RF Generator
-A si5351 is used to generate the RF signal 
+## RX Receiver
+The ESP32-S3 has two 12bit ADC components, but its planned to use a dedicated 24-Bit, 96-kHz Stereo ADC, PCM1808
+https://www.digikey.com/en/products/detail/texas-instruments/PCM1808PWR/1573355
+
+## TX RF Generator
+A si5351 is used to generate the RF signal
 
 ## RF Board
-the RF board will be very similar to that of the uSDX
+the RF board will be very similar to that of the uSDX, maybe the interface can be such that the uSDX board can be used as is.
 
 # Block Diagram
 ![image](https://github.com/Nehem11e/congenial-potato/assets/171144347/862e193e-2f44-4cad-9847-0a13f6fd8985)
