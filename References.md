@@ -1,7 +1,7 @@
 # Referenced Repositories
 ## ATMEGA328P
 
-##SSB from si5351 chip
+## SSB from si5351 chip
 http://pe1nnz.nl.eu.org/2013/05/direct-ssb-generation-on-pll.html
 
 ## High Performance SDR
